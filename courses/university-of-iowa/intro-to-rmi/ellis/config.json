@@ -137,61 +137,61 @@
     {
       "file": "Test Bank Topic 7.xlsx",
       "topic": "Topic 7",
-      "enabled": false,
+      "enabled": true,
       "group": "Midterm 3"
     },
     {
       "file": "Test Bank Topic 8.xlsx",
       "topic": "Topic 8",
-      "enabled": false,
+      "enabled": true,
       "group": "Midterm 3"
     },
     {
       "file": "Test Bank Topic 9.xlsx",
       "topic": "Topic 9",
-      "enabled": false,
+      "enabled": true,
       "group": "Midterm 3"
     },
     {
       "file": "Test Bank Reading RAND HIE.xlsx",
       "topic": "RAND HIE Paper-Cast",
-      "enabled": false,
+      "enabled": true,
       "group": "Midterm 3"
     },
     {
       "file": "Test Bank Reading United Welfare.xlsx",
       "topic": "United Welfare Paper-Cast",
-      "enabled": false,
+      "enabled": true,
       "group": "Midterm 3"
     },
     {
       "file": "Test Bank Reading Oregon Medicaid.xlsx",
       "topic": "Oregon Medicaid Paper-Cast",
-      "enabled": false,
+      "enabled": true,
       "group": "Midterm 3"
     },
     {
       "file": "Test Bank Reading Arrow Health Economics.xlsx",
       "topic": "Arrow Health Economics Paper-Cast",
-      "enabled": false,
+      "enabled": true,
       "group": "Midterm 3"
     },
     {
       "file": "Test Bank Reading Social Insurance.xlsx",
       "topic": "Social Insurance Paper-Cast",
-      "enabled": false,
+      "enabled": true,
       "group": "Midterm 3"
     },
     {
       "file": "Test Bank Topic Gruber Video.xlsx",
       "topic": "Health Insurance Videos",
-      "enabled": false,
+      "enabled": true,
       "group": "Midterm 3"
     },
     {
       "file": "Test Bank Topic HIG.xlsx",
       "topic": "Health Insurance Game",
-      "enabled": false,
+      "enabled": true,
       "group": "Midterm 3"
     }
   ],
